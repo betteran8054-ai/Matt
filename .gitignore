@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# 비밀 키
+.env
+.env*.local
+
+# 보관된 핵심 발견 요약 (내 컴퓨터에만)
+data/
