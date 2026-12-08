@@ -9,7 +9,8 @@ export const metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="ko">
-      <body>{children}</body>
+      {/* 브라우저 확장(예: Grammarly)이 body에 속성을 붙여 생기는 hydration 경고를 무시 */}
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }
